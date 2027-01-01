@@ -1,21 +1,54 @@
-MIT License
+TwoQuarks Research License
+All rights reserved © TwoQuarks 2027
 
-Copyright (c) 2026 Jaime Ledesma | TwoQuarks
+Copyright (c) 2026-2027 Jaime Ledesma | TwoQuarks
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Scope
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+This license covers the contents of the CRAD repository, including source
+code, documentation, data, results, figures and papers (the Material), except
+for the items listed in section 5.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+2. Permission required
+
+All rights are reserved. No license is granted by publication of the Material.
+Any use not listed in section 4 requires prior written permission from
+TwoQuarks. This includes, without limitation:
+
+  - running, copying or reproducing the Material
+  - modifying, translating or creating derivative works
+  - publishing, distributing, sublicensing or selling it
+  - commercial use of any kind
+  - building datasets from it
+  - using it to train, fine-tune or evaluate AI models
+
+3. How to request permission
+
+Write to research@twoquarks.com and describe the Material, the intended use,
+and who will use it. Permission is valid only when TwoQuarks grants it in
+writing, and only for the use described. No reply means no permission.
+
+4. What does not require permission
+
+  - viewing and forking the repository within GitHub, to the extent granted to
+    GitHub users by the GitHub Terms of Service
+  - linking to the repository and citing it
+  - short quotations with attribution, and any other use that applicable law
+    allows without permission
+
+5. What this license does not cover
+
+  - Third party software, models, datasets and other material, which remain
+    under the terms of their owners.
+  - Papers and records deposited in Zenodo or other repositories. Each copy
+    obtained there is governed by the license shown on its record.
+  - Versions of this repository published earlier under the MIT License. They
+    keep the terms under which they were published.
+
+6. No warranty
+
+The Material is provided as is, without warranty of any kind, express or
+implied. To the extent permitted by law, TwoQuarks is not liable for any claim
+or damage arising from the Material or its use.
+
+Contact: research@twoquarks.com
